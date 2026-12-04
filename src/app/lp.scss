@@ -206,7 +206,7 @@ border:1.5px solid var(--line);border-radius:12px;padding:15px 18px;font-weight:
 }
 .worry .ck{flex:none;width:24px;height:24px;border-radius:50%;background:var(--navy-900);display:inline-flex;align-items:center;justify-content:center;margin-top:.15em}
 .worry .ck svg{width:13px;height:13px}
-.arrow-note{margin:.1em 0 1.5em;}
+.arrow-note{margin:.1em 0 1.5em;text-align:center;}
 .essay{max-width:44em;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:26px 28px;box-shadow:var(--shadow-sm)}
 .essay p:last-child{margin-bottom:0}
 .essay .em{font-weight:900;color:var(--navy-900);background:linear-gradient(transparent 64%,#c3d6fb 64%)}

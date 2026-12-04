@@ -11,39 +11,47 @@ const notoSansJP = Noto_Sans_JP({
   variable: '--font-noto-sans-jp',
 });
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : 'http://localhost:3000');
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
+  metadataBase: new URL(siteUrl),
   title: {
-    default: 'UIT-Fukuoka | 福岡エンジニア専門キャリア相談所',
+    default: 'UIT-Fukuoka | 福岡のITエンジニア向けキャリア相談所',
     template: '%s | UIT-Fukuoka',
   },
   description:
-    '福岡・UIターンエンジニアのキャリア相談なら UIT-Fukuoka。転職前提なし、初回90分無料。あなたのキャリアを、もっと自由に。',
+    'UIT-Fukuokaは、福岡で働きたいITエンジニア（UIターン希望者含む）のためのキャリア相談所兼転職エージェントです。求人紹介を前提としない、無料のキャリア相談を行っています。',
   keywords: [
     '福岡', 'エンジニア', '転職', 'UIターン', 'キャリア相談', 'IT転職', '無料相談'
   ],
   openGraph: {
     type: 'website',
     locale: 'ja_JP',
-    url: process.env.NEXT_PUBLIC_SITE_URL,
+    url: siteUrl,
     siteName: 'UIT-Fukuoka',
-    title: 'UIT-Fukuoka | 福岡エンジニア専門キャリア相談所',
+    title: 'UIT-Fukuoka | 福岡のITエンジニア向けキャリア相談所',
     description:
-      '福岡・UIターンエンジニアのキャリア相談なら UIT-Fukuoka。転職前提なし、初回90分無料。',
+      'UIT-Fukuokaは、福岡で働きたいITエンジニア（UIターン希望者含む）のためのキャリア相談所兼転職エージェントです。求人紹介を前提としない、無料のキャリア相談を行っています。',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'UIT-Fukuoka',
+        alt: 'UIT-Fukuoka | 福岡のITエンジニア向けキャリア相談所',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'UIT-Fukuoka | 福岡エンジニア専門キャリア相談所',
+    title: 'UIT-Fukuoka | 福岡のITエンジニア向けキャリア相談所',
     description:
-      '福岡・UIターンエンジニアのキャリア相談なら UIT-Fukuoka。転職前提なし、初回90分無料。',
+      'UIT-Fukuokaは、福岡で働きたいITエンジニア（UIターン希望者含む）のためのキャリア相談所兼転職エージェントです。求人紹介を前提としない、無料のキャリア相談を行っています。',
     images: ['/og-image.png'],
   },
   robots: {

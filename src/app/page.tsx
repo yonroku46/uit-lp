@@ -44,7 +44,8 @@ export default function HomePage() {
 <div>
 <div className="hero-top">
 <p className="hero-pill">
-  <b>ITエンジニア専門</b>のオンラインキャリア相談所
+  <span><b>ITエンジニア専門</b>の</span>
+  <span>オンラインキャリア相談所</span>
 </p>
 </div>
 <h1 className="hero-lead-title">転職をゴールにしない。<br />求人紹介ありきではない。<br /><span className="hl">自分らしい働き方</span>を見つけることを最優先します。</h1>
@@ -107,7 +108,7 @@ export default function HomePage() {
 <p>転職するかどうかは、その後に決めれば大丈夫です。</p>
 <p>まずは無料キャリア相談から。</p>
 <p>求人紹介を前提としないキャリア相談です。</p>
-<Image className="arrow-note" src="/icon/arrow-down.svg" alt="arrow" width={14} height={14} />
+<p className="arrow-note">▼</p>
 <p>その後、求人紹介が必要な方のみに転職エージェントとしてサポートしています。</p>
 <p>主に福岡で働きたいITエンジニア（UIターン希望者含む）への求人を主に取り扱っています。（東京・大阪で働きたい方への求人もございます）</p>
 
