@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from 'next';
 import { Shippori_Mincho_B1 } from 'next/font/google';
+import Image from 'next/image';
 import './lp.scss';
 
 const shippori = Shippori_Mincho_B1({
@@ -43,7 +44,7 @@ export default function HomePage() {
 <div>
 <div className="hero-top">
 <p className="hero-pill">
-  <b>ITエンジニア専門</b> のオンラインキャリア相談所
+  <b>ITエンジニア専門</b>のオンラインキャリア相談所
 </p>
 </div>
 <h1 className="hero-lead-title">転職をゴールにしない。<br />求人紹介ありきではない。<br /><span className="hl">自分らしい働き方</span>を見つけることを最優先します。</h1>
@@ -55,11 +56,11 @@ export default function HomePage() {
 </ul>
 <div className="hero-cta">
 <a className="btn btn-cta btn-lg" href="#apply">無料キャリア相談に申し込む <span className="arr" aria-hidden="true">→</span></a>
-<p className="cta-note">費用は無料 ／ 60～90分・オンライン ／ 基本は福岡へUIターン希望の方（それ以外の方も可能）</p>
+<p className="cta-note">費用は無料 / 60～90分・オンライン / 基本は福岡へUIターン希望の方（それ以外の方も可能）</p>
 </div>
 <ul className="hero-facts">
 <li><span className="f-label">対象者</span><span className="f-value jobs">システムエンジニア、バックエンドエンジニア、webエンジニア、フルスタックエンジニア、AIエンジニア、インフラエンジニアなど</span></li>
-<li><span className="f-label">時間</span><span className="f-value">60～90分／回（オンライン）</span></li>
+<li><span className="f-label">時間</span><span className="f-value">60～90分/回（オンライン）</span></li>
 <li><span className="f-label">費用</span><span className="f-value">無料</span></li>
 </ul>
 </div>
@@ -106,7 +107,7 @@ export default function HomePage() {
 <p>転職するかどうかは、その後に決めれば大丈夫です。</p>
 <p>まずは無料キャリア相談から。</p>
 <p>求人紹介を前提としないキャリア相談です。</p>
-<p className="arrow-note" aria-hidden="true">↓</p>
+<Image className="arrow-note" src="/icon/arrow-down.svg" alt="arrow" width={14} height={14} />
 <p>その後、求人紹介が必要な方のみに転職エージェントとしてサポートしています。</p>
 <p>主に福岡で働きたいITエンジニア（UIターン希望者含む）への求人を主に取り扱っています。（東京・大阪で働きたい方への求人もございます）</p>
 
@@ -119,7 +120,7 @@ export default function HomePage() {
 <div className="cta-band">
 <h2>転職するかどうかは、その後に決めれば大丈夫です。</h2>
 <p>まずは無料キャリア相談から。あなたの価値観・強み・これからの人生の目的を一緒に考えます。</p>
-<ul className="cta-points"><li>費用 無料</li><li>60～90分／回</li><li>オンライン</li><li className="jobs">対象：システムエンジニア、バックエンドエンジニア、webエンジニア、フルスタックエンジニア、AIエンジニア、インフラエンジニアなど</li></ul>
+<ul className="cta-points"><li>費用 無料</li><li>60～90分/回</li><li>オンライン</li><li className="jobs">対象：システムエンジニア、バックエンドエンジニア、webエンジニア、フルスタックエンジニア、AIエンジニア、インフラエンジニアなど</li></ul>
 <a className="btn btn-cta btn-lg" href="#apply">無料キャリア相談に申し込む <span className="arr" aria-hidden="true">→</span></a>
 <p className="cta-note">お申し込みはメールで受け付けています。下の案内をご覧ください。</p>
 </div>
@@ -209,7 +210,8 @@ export default function HomePage() {
 <section className="sheet tint" id="step">
 <div className="sec-head">
 <span className="sec-tag orange">STEP</span>
-<h2 className="sec">キャリア相談（キャリアカウンセリング・コーチング）のSTEP</h2>
+<h2 className="sec">キャリア相談(ウンセリング・コーチング)のSTEP
+</h2>
 </div>
 
 <div className="info-strip">
@@ -296,10 +298,6 @@ export default function HomePage() {
 
 
 <section className="sheet" id="vision">
-<div className="sec-head">
-<span className="sec-tag">VISION / MISSION / VALUE</span>
-<h2 className="sec">Vision（目指す未来）・Mission（果たす使命）・Value（大切にする価値観）</h2>
-</div>
 
 <div className="vmv-block">
 <p className="vmv-label">Vision（目指す未来）</p>
@@ -378,7 +376,7 @@ export default function HomePage() {
 </div>
 </div>
 
-<p style={{margin:'4px 0 0',fontWeight:'700'}}><a href="https://note.com/kuni_cc0702" target="_blank" rel="noopener" style={{color:'var(--cta-dark)',textDecoration:'underline',textUnderlineOffset:'4px'}}>noteにアドラー心理学のことを書いてます</a></p>
+<p style={{margin:'4px 0 0',fontWeight:'700',width:'fit-content',marginLeft:'auto'}}><a href="https://note.com/kuni_cc0702" target="_blank" rel="noopener" style={{color:'var(--cta-dark)',textDecoration:'underline',textUnderlineOffset:'4px'}}>noteにアドラー心理学のことを書いてます</a></p>
 
 <h3 className="mid">UIT-Fukuoka</h3>
 <p>福岡へUIターン希望、福岡で働きたいITエンジニア向けキャリアカウンセリング・コーチング</p>
@@ -404,7 +402,7 @@ export default function HomePage() {
 </div>
 <div className="safe">
 <span className="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M9 21h6" /></svg></span>
-<div><h4>オンラインで完結します</h4><p>時間は60～90分／回（オンライン）。福岡以外にお住まいの方も相談できます。</p></div>
+<div><h4>オンラインで完結します</h4><p>時間は60～90分/回（オンライン）。福岡以外にお住まいの方も相談できます。</p></div>
 </div>
 <div className="safe">
 <span className="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z" /></svg></span>
@@ -433,15 +431,16 @@ export default function HomePage() {
 
 <div className="frame orange" style={{marginBottom:'22px'}}>
 <p className="fb-title"><span className="sq" aria-hidden="true">■</span>メールにご記入いただく内容</p>
-<ol style={{margin:'0',paddingLeft:'1.4em',lineHeight:'2'}}>
+<ol style={{margin:'0',paddingLeft:'1.4em',paddingBottom:'1.4em',lineHeight:'2'}}>
 <li><strong>お名前</strong></li>
 <li><strong>メールアドレス</strong></li>
 <li><strong>電話番号</strong>（任意）</li>
-<li><strong>現在の職種・経験年数</strong>　例）Webエンジニア／経験5年</li>
-<li><strong>相談希望日時</strong>　例）平日19時以降、土曜午前など<br /><span style={{fontSize:'.88rem',color:'var(--ink-soft)'}}>キャリア相談（キャリアカウンセリング・コーチング）：時間 60～90分/回（オンライン）／費用 無料</span></li>
+<li><strong>現在の職種・経験年数</strong>　例）Webエンジニア / 経験5年</li>
+<li><strong>相談希望日時</strong>　例）平日19時以降、土曜午前など</li>
 <li><strong>相談内容・ご質問</strong>　今のお悩みや、相談で聞いてみたいことをご自由にお書きください。</li>
 </ol>
-<p style={{fontSize:'.88rem',color:'var(--ink-soft)',margin:'14px 0 0'}}>※電話番号以外はすべてご記入ください。</p>
+<p style={{fontSize:'.88rem',color:'var(--ink-soft)',margin:'0'}}>※電話番号以外はすべてご記入ください。</p>
+<p style={{fontSize:'.88rem',color:'var(--ink-soft)',margin:'0'}}>※キャリア相談(キャリアカウンセリング・コーチング)：時間 60～90分/回（オンライン）/ 費用: 無料</p>
 </div>
 
 </section>
