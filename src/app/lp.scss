@@ -459,13 +459,12 @@ footer a{color:#fff}
    LP readability overrides
    ===================================================================== */
 
-/* --- typography: Japanese phrase-aware wrapping, comfortable measure --- */
-word-break:auto-phrase;
+/* --- typography: natural Japanese wrapping, comfortable measure --- */
+word-break:normal;
 line-break:strict;
 overflow-wrap:break-word;
 line-height:1.8;
-h1,h2,h3,h4,.lead-strong,.hero-pill,.cta-band h2{text-wrap:balance;word-break:auto-phrase}
-p,li{text-wrap:pretty}
+h1,h2,h3,h4,.lead-strong,.hero-pill,.cta-band h2{word-break:normal;text-wrap:wrap}
 .wrap{max-width:1000px}
 main{padding:36px 0 8px}
 
@@ -482,8 +481,10 @@ main{padding:36px 0 8px}
 /* --- hero: one consistent (centered) axis --- */
 .hero .wrap{padding-top:36px;padding-bottom:44px}
 .hero-top{margin-bottom:6px}
-.hero-pill{margin:0 0 14px;font-size:clamp(1.15rem,3.6vw,1.8rem);border-width:2px;white-space:normal;display:block;max-width:100%}
+.hero-pill{margin:0 0 14px;font-size:clamp(1.05rem,3.6vw,1.8rem);border-width:2px;white-space:normal;display:inline-block;max-width:100%}
+.hero-pill>span{display:inline-block}
 .hero-pill b{display:inline}
+@media(max-width:640px){.hero-pill{font-size:clamp(.95rem,4vw,1.12rem);padding:.5em .9em}}
 .hero h1{text-align:center;font-size:clamp(1.4rem,4.2vw,2.3rem);line-height:1.55;margin-bottom:20px}
 .hero-lead{margin:0 auto 22px;text-align:center;font-size:.97rem;max-width:34em}
 .hero-checks{width:fit-content;max-width:100%;margin:0 auto 28px}

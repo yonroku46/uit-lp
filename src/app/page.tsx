@@ -105,7 +105,7 @@ export default function HomePage() {
 </div>
 
 <p>アドラー心理学を活用したキャリアカウンセリングで、あなたの価値観・強み・これからの人生の目的を一緒に考えます。</p>
-<p>転職するかどうかは、その後に決めれば大丈夫です。</p>
+<p>転職するかどうかはその後に決めれば大丈夫です。</p>
 <p>まずは無料キャリア相談から。</p>
 <p>求人紹介を前提としないキャリア相談です。</p>
 <p className="arrow-note">▼</p>
@@ -119,7 +119,7 @@ export default function HomePage() {
 
 
 <div className="cta-band">
-<h2>転職するかどうかは、その後に決めれば大丈夫です。</h2>
+<h2>転職するかどうかはその後に決めれば大丈夫です。</h2>
 <p>まずは無料キャリア相談から。あなたの価値観・強み・これからの人生の目的を一緒に考えます。</p>
 <ul className="cta-points"><li>費用 無料</li><li>60～90分/回</li><li>オンライン</li><li className="jobs">対象：システムエンジニア、バックエンドエンジニア、webエンジニア、フルスタックエンジニア、AIエンジニア、インフラエンジニアなど</li></ul>
 <a className="btn btn-cta btn-lg" href="#apply">無料キャリア相談に申し込む <span className="arr" aria-hidden="true">→</span></a>
@@ -143,7 +143,7 @@ export default function HomePage() {
 <h3 className="mid">こんな方におすすめ</h3>
 <div className="frame">
 <ul className="check-list" style={{marginBottom:'0'}}>
-<li>これからのキャリアの方向性を明確にしたい</li>
+<li>将来のキャリアの方向性を明確にしたい</li>
 <li>ワクワクしながら働きたい</li>
 <li>将来が漠然と不安</li>
 <li>自分の強みを知りたい</li>
