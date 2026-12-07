@@ -485,7 +485,7 @@ main{padding:36px 0 8px}
 .hero-pill>span{display:inline-block}
 .hero-pill b{display:inline}
 @media(max-width:640px){.hero-pill{font-size:clamp(.95rem,4vw,1.12rem);padding:.5em .9em}}
-.hero h1{text-align:center;font-size:clamp(1.4rem,4.2vw,2.3rem);line-height:1.55;margin-bottom:20px}
+.hero h1{text-align:center;font-size:clamp(1.4rem,4.2vw,2.1rem);line-height:1.55;margin-bottom:20px}
 .hero-lead{margin:0 auto 22px;text-align:center;font-size:.97rem;max-width:34em}
 .hero-checks{width:fit-content;max-width:100%;margin:0 auto 28px}
 .hero-cta{text-align:center}
@@ -581,7 +581,7 @@ main{padding-top:22px}
 .frame,.vmv-block{padding:16px 18px}
 .essay,.mail-box{padding:20px 18px}
 .steps li{flex-direction:column;gap:10px}
-.steps .s-num{display:flex;align-items:center;gap:8px;text-align:left}
+.steps .s-num{display:flex;flex-direction: column;gap:4px;text-align:left}
 .steps .s-num b{margin-top:0;width:40px;height:40px;font-size:1.15rem}
 .profile-table th{width:5.5em;white-space:normal}
 .profile-table th,.profile-table td{padding:9px 12px;font-size:.92rem}
@@ -747,7 +747,7 @@ overflow-x:clip;
 .site-head .wrap{max-width:1160px;min-height:62px;gap:16px;flex-wrap:nowrap}
 .brand{display:block;flex:none;white-space:nowrap;margin-right:auto;line-height:1.1}
 .brand-en{display:block;font-size:1.2rem;line-height:1.15;letter-spacing:.03em;white-space:nowrap}
-.brand-ja{display:block;margin-top:3px;margin-left:2px;font-size:.6rem;letter-spacing:-'.02em';line-height:1;white-space:nowrap;color:var(--navy-100)}
+.brand-ja{display:block;margin-top:3px;margin-left:2px;font-size:.6rem;letter-spacing:.08em;line-height:1;white-space:nowrap;color:var(--navy-100)}
 .head-nav{gap:2px;flex:none}
 .head-nav a{font-size:.8rem;padding:8px;letter-spacing:.01em}
 .btn-head{flex:none}
@@ -793,8 +793,200 @@ padding:6px 0 28px;margin:0 auto 28px;
 .brand-ja{display:block;font-size:.54rem;letter-spacing:.16em}
 }
 
-/* paragraph spacing only BETWEEN items; never trailing space inside a box */
-p{margin:0 0 1em}
+/* =====================================================================
+   Spacing, flex/grid rhythm & readability polish
+   ===================================================================== */
+
+/* Use zero-specificity :where(p) so class margins (.hero-lead, .cta-note, .lead-strong, etc.) are never clobbered */
+:where(p){margin:0 0 1em}
+:where(p:last-child){margin-bottom:0}
+
+/* --- Main container & section vertical rhythm --- */
+main{padding:40px 0 12px}
+.sheet{padding:clamp(32px,5vw,56px) clamp(20px,5vw,56px);margin-bottom:28px}
+.sec-head{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:28px}
+.sec-tag{margin-bottom:0}
+h2.sec{margin-bottom:0}
+.sec-lead{margin:2px 0 0}
+h3.mid{margin:36px auto 16px}
+
+/* --- Hero: unified centered flex column with consistent gaps --- */
+.hero .wrap{padding-top:44px;padding-bottom:52px}
+.hero .wrap>div:first-child{display:flex;flex-direction:column;align-items:center;gap:22px}
+.hero-top{margin:0}
+.hero-pill{margin:0}
+.hero h1{margin:0}
+.hero-lead{margin:0 auto;max-width:38em}
+.hero-checks{margin:0 auto;gap:12px}
+.hero-checks li{gap:10px;align-items:flex-start}
+.hero-checks .ck{margin-top:.22em}
+.hero-cta{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.hero-cta .cta-note{margin:0 auto;max-width:38em}
+.hero-facts{width:100%;margin:8px 0 0;gap:12px}
+.hero-facts li{display:flex;flex-direction:column;gap:4px;padding:16px 20px}
+
+/* --- About & body flow --- */
+.section-photo{margin:28px auto 0}
+.section-photo.cool-illust{margin:0 auto 28px}
+.worry-grid{gap:12px;margin:14px auto 22px}
+.worry{gap:10px;align-items:flex-start;padding:14px 16px}
+.lead-strong{margin:28px auto;padding:20px 24px}
+.frame,.frame.orange{padding:20px 24px;margin:0 auto 16px}
+.frame .fb-title{margin:0 0 8px}
+.arrow-note{margin:14px auto;text-align:center;font-size:1.2rem;line-height:1;color:var(--cta)}
+.essay{margin:24px auto 0;padding:24px 28px}
+.essay p+p{margin-top:.85em}
+.cta-wrap{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:32px}
+.cta-wrap .cta-note{margin:0}
+.btn-row{gap:12px 16px}
+
+/* --- CTA bands: centered flex column --- */
+.cta-band{display:flex;flex-direction:column;align-items:center;gap:18px;padding:clamp(32px,5vw,48px) clamp(20px,5vw,48px);margin-bottom:28px}
+.cta-band h2,.cta-band p,.cta-band .cta-points,.cta-band .cta-note{margin:0}
+.cta-band p{max-width:38em}
+.cta-points{gap:8px 10px;justify-content:center;max-width:680px}
+.cta-points li.jobs{padding:.5em 1.2em}
+
+/* --- Check list --- */
+.check-list{margin:0 auto 24px}
+.check-list li{padding:.75em 0 .75em 2.1em}
+.check-list li::before{top:.82em}
+
+/* --- Compare table --- */
+.compare-v2{margin:0 auto}
+.compare-v2 .cmp-cell{gap:10px;padding:14px 16px;align-items:flex-start}
+
+/* --- Info strip --- */
+.info-strip{gap:12px;margin:24px auto}
+.info-strip .cell{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:16px 20px}
+.sheet>.info-strip:last-child{margin-bottom:0}
+
+/* --- Steps & merits --- */
+.steps{gap:14px;margin:0 auto}
+.steps li{align-items:flex-start;gap:20px;padding:22px 24px}
+.steps li>div{display:flex;flex-direction:column;gap:6px}
+.steps h4{margin:0}
+.after-steps{margin:20px auto 0;padding:20px 24px;display:flex;flex-direction:column;gap:4px}
+.after-steps p{margin:0}
+.merits{gap:16px;margin:0 auto}
+.merits li{display:flex;flex-direction:column;gap:8px;padding:22px}
+.merits .m-num{margin:0 0 2px}
+.merits h4{margin:0}
+
+/* --- VMV --- */
+.vmv-block,.vmv-block.mission,.vmv-block.value{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:0 0 30px;margin:0 auto 30px}
+.vmv-block.value{padding-bottom:0;margin-bottom:0}
+.vmv-label,.vmv-block h3{margin:0}
+.values{width:100%;gap:0 32px;margin:4px 0 0}
+.values li,.values li:last-child{display:flex;flex-direction:column;gap:6px;padding:16px 0}
+.values h4{margin:0}
+
+/* --- Counselor profile --- */
+.profile{gap:28px 32px;align-items:start}
+.profile-photo{display:flex;flex-direction:column;gap:12px}
+.profile-photo figcaption{display:flex;flex-direction:column;gap:8px;margin:0}
+.profile-photo .badge{margin:0;font-size:var(--fs-xs);padding:8px;letter-spacing:0}
+.profile>div{display:flex;flex-direction:column;gap:14px}
+.profile-table{margin:0}
+.qual-list{display:flex;flex-direction:column;gap:6px}
+
+/* --- Safe points --- */
+.safe-grid{gap:16px;margin:0 auto}
+.safe{gap:14px;align-items:flex-start;padding:18px 20px}
+.safe>div{display:flex;flex-direction:column;gap:4px}
+.safe h4{margin:0}
+
+/* --- Contact / Mail box --- */
+.mail-box{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 24px;margin:24px auto}
+.form-sheet .frame.orange{display:flex;flex-direction:column;gap:10px;margin-bottom:0}
+
+/* --- Footer --- */
+footer{margin-top:36px}
+footer .wrap{display:flex;flex-direction:column;gap:12px;padding-top:44px;padding-bottom:44px}
+footer .f-brand,footer p{margin:0}
+.foot-links{gap:4px 22px;margin:6px 0}
+.copyright{margin-top:8px;padding-top:18px}
+
+/* --- Remove trailing margin inside any container --- */
 .sheet>:last-child,.frame>:last-child,.essay>:last-child,.after-steps>:last-child,.mail-box>:last-child,.vmv-block>:last-child,.cta-band>:last-child,.safe>div>:last-child,.profile>div>:last-child,.profile-table td>:last-child,.steps li>div>:last-child,.merits li>:last-child,.values li>:last-child,.mini-card>:last-child,footer .wrap>:last-child{margin-bottom:0}
-p:last-child{margin-bottom:0}
+
+/* --- Mobile spacing & typography polish --- */
+@media(max-width:640px){
+/* Slightly tighter mobile scale + tracking so 1-char orphans fit cleanly on 1 line */
+--fs-xs:.72rem;
+--fs-sm:.82rem;
+--fs-base:.9rem;
+--fs-md:.98rem;
+--fs-lg:1.06rem;
+--fs-h2:clamp(1.14rem,4.7vw,1.32rem);
+letter-spacing:.01em;
+
+p,li,td,th,.sec-lead,.hero-lead,.cmp-cell,.check-list li,.plain-list li,.hero-checks li,.worry,.after-steps,.cta-band p,.essay p,.profile-table td,.profile-table th{
+letter-spacing:.01em;
+}
+
+/* Flatten outer gutters: full-bleed sheets & CTA bands so there is no padding-in-padding-in-padding */
+.wrap{padding:0 16px}
+main{padding:12px 0 0}
+main>.wrap{padding:0}
+.sheet{border-radius:0;border-left:0;border-right:0;box-shadow:none;padding:30px 16px;margin-bottom:10px}
+.cta-band{border-radius:0;box-shadow:none;gap:14px;padding:30px 16px;margin-bottom:10px}
+
+/* Hero */
+.hero .wrap{padding-top:28px;padding-bottom:34px}
+.hero .wrap>div:first-child{gap:16px}
+.hero-pill{font-size:clamp(.92rem,3.9vw,1.08rem);padding:.45em .85em}
+.hero h1{font-size:clamp(1.2rem,5vw,1.45rem);line-height:1.5}
+.hero-checks{gap:10px}
+.hero-checks li{font-size:clamp(.82rem,3.5vw,.9rem);gap:8px}
+.hero-checks .ck{width:20px;height:20px;margin-top:.2em}
+.hero-facts{gap:10px}
+.hero-facts li{padding:12px 14px}
+
+/* Headings & buttons */
+.sec-head{gap:6px;margin-bottom:20px}
+h3.mid{margin:26px auto 12px}
+.cta-band h2{font-size:clamp(1.1rem,4.5vw,1.28rem)}
+.vmv-block h3{font-size:clamp(1.02rem,4.2vw,1.15rem)}
+.btn,.btn-lg{font-size:.94rem;min-height:50px;padding:.7em 1em;letter-spacing:.02em}
+.btn-head{font-size:.82rem;min-height:38px;padding:.35em 1em}
+
+/* Inner blocks: slim horizontal padding so text gets max width */
+.section-photo{margin-top:20px}
+.section-photo.cool-illust{margin-bottom:20px}
+.worry-grid{gap:8px;margin:12px auto 18px}
+.worry{padding:11px 12px;gap:8px;font-size:.88rem}
+.worry .ck{width:20px;height:20px}
+.lead-strong{margin:20px auto;padding:14px 14px;font-size:.94rem}
+.frame,.frame.orange{padding:14px;margin-bottom:12px}
+.essay{padding:16px 14px;margin-top:18px}
+.check-list li{padding:.65em 0 .65em 1.9em;font-size:.88rem}
+.check-list li::before{width:19px;height:19px;top:.75em}
+.info-strip{gap:10px;margin:18px auto}
+.info-strip .cell{padding:12px 14px}
+.steps{gap:10px}
+.steps li{flex-direction:row;align-items:flex-start;gap:12px;padding:14px}
+.steps .s-num{flex-direction:column;align-items:center;gap:4px;text-align:center}
+.steps .s-num b{width:36px;height:36px;font-size:1.05rem}
+.after-steps{padding:14px}
+.merits{gap:10px}
+.merits li{padding:14px}
+.vmv-block,.vmv-block.mission,.vmv-block.value{gap:8px;padding-bottom:22px;margin-bottom:22px}
+.vmv-block.value{padding-bottom:0;margin-bottom:0}
+.values{gap:0}
+.profile{gap:20px}
+.profile-photo{max-width:260px}
+.profile-photo .badge{font-size:var(--fs-xs);padding:7px 8px;letter-spacing:0}
+.profile-table th{width:5.2em;padding:9px 8px;font-size:.8rem}
+.profile-table td{padding:9px 10px;font-size:.82rem}
+.qual-list li{padding-left:1.15em;font-size:.79rem;letter-spacing:0}
+.qual-list li::before{width:7px;height:7px;top:.62em}
+.safe-grid{gap:10px}
+.safe{padding:14px;gap:12px}
+.safe .ic{width:36px;height:36px}
+.mail-box{padding:18px 14px;margin:16px auto}
+.cta-wrap{margin-top:22px}
+footer{margin-top:12px}
+footer .wrap{padding-top:30px;padding-bottom:34px;gap:10px}
+}
 }
